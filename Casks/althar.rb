@@ -1,9 +1,9 @@
 cask "althar" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.9.0"
-  sha256 arm:   "02e7af8627c4bd799b377415102c36785ecce30f40fc547ad75f3fa9fa18f5a0",
-         intel: "5701915a9c328b81d62f3bc0789d5f1aee4672048c11001b886e05ab1ddaa42e"
+  version "0.10.0"
+  sha256 arm:   "efb7988176719be550f360656ef3947bfb62b26c181b20c2200443a705b453db",
+         intel: "c55ef10419b00e783b996b163091072278fc843beeab2ac9537b3652cc0722df"
 
   url "https://github.com/AltharIDE/althar/releases/download/v#{version}/Althar-#{version}-#{arch}.dmg"
   name "Althar"
